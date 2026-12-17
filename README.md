@@ -19,7 +19,7 @@ across both the player and opponent's boards, either clockwise
 or anticlockwise, depending on the direction and number of
 rotations specified.
 
-<img width="700" height="410" alt="Card rotation demonstration" src="https://github.com/user-attachments/assets/d6dc872d-6c4b-47db-a288-cf8fa2527453" />
+![Niv's Train](./assets/nivs-train.gif)
 
 I began thinking about how this could be implemented through
 index manipulation and how other card abilities could interact
